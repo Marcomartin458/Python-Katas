@@ -793,6 +793,8 @@ print("36. Eliminar:", procesar_texto(texto_ejemplo, "eliminar", "mundo"))
 # =====================================================================
 
 def momento_del_dia(hora):
+    if not (0 <= hora < 24):
+        return "Hora no válida. Debe estar entre 0 y 23."
     if 6 <= hora < 12:
         return "día"
     elif 12 <= hora < 20:
@@ -815,6 +817,8 @@ print("37. Momento del día (15h):", momento_del_dia(15))
 # =====================================================================
 
 def calificacion_texto(nota):
+    if not (0 <= nota <= 100):
+        return "nota fuera de rango"
     if 0 <= nota <= 69:
         return "insuficiente"
     elif 70 <= nota <= 79:
